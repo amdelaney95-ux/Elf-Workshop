@@ -2,7 +2,6 @@
   "name": "Elf Workshop",
   "short_name": "Elf Workshop",
   "description": "Run Santa's toy workshop: memory, stop-and-go and rule-switching games for ages 3 to 6.",
-  "id": "./",
   "start_url": "index.html",
   "scope": "./",
   "display": "standalone",
